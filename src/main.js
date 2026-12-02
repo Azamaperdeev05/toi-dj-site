@@ -254,7 +254,6 @@ document.querySelector('#app').innerHTML = `
 <footer class="footer">
   <span>© ${new Date().getFullYear()} TOI DJ</span>
   <a href="${WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a>
-  <button type="button" id="footerResetPasswordBtn" class="link-btn">Құпиясөзді қалпына келтіру</button>
 </footer>`;
 
 // ---------- Демо: ән, пэдтер, ducking ----------
@@ -398,6 +397,3 @@ if ('gpu' in navigator && !matchMedia('(prefers-reduced-motion: reduce)').matche
   if (document.readyState === 'complete') startFx();
   else addEventListener('load', startFx, { once: true });
 }
-
-// Құпиясөзді қалпына келтіру: бет салынғаннан кейін (футердегі батырма табылуы үшін) және бөлек жүктеледі.
-import('./recovery.js');
