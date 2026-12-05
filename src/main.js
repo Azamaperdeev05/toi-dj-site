@@ -50,6 +50,7 @@ const icon = {
   trash: '<path d="M8 4V3h8v1h5v2H3V4zm-2 4h12l-1 13H7z"/>',
   check: '<path d="m9 16.2-4.2-4.2-1.4 1.4L9 19 21 7l-1.4-1.4z"/>',
   apple: '<path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5a11 11 0 0 0 1.4-2.9c-.1 0-2.7-1-2.7-4.1zM13.8 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/>',
+  android: '<path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>',
   windows: '<path d="M3 5.5 10.4 4.5v7H3zm0 13 7.4 1v-7H3zm8.4 1.2L21 21v-8.5h-9.6zm0-15.4v7.2H21V3z"/>',
 };
 const svg = (name, size = 18) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${icon[name]}</svg>`;
@@ -247,6 +248,12 @@ document.querySelector('#app').innerHTML = `
         <a class="btn btn-ghost" href="${WHATSAPP}" target="_blank" rel="noopener">Орнатқышты сұрау</a>
         <p class="note">Windows орнатқышы жақында осы бетке қойылады. Әзірге WhatsApp арқылы жібереміз.</p>
       </div>
+      <div class="dl" data-os="android">
+        <div class="dl-head">${svg('android', 22)}<h3>Android</h3><span class="badge">Сізге осы</span></div>
+        <p class="muted">Телефон мен планшет: компьютердегі TOI DJ-дің пульті (Wi-Fi арқылы)</p>
+        <a class="btn btn-primary" href="/Toi-DJ-Android.apk" download>Жүктеу (.apk)</a>
+        <p class="note">Орнатқанда Android «белгісіз көздерден орнатуға» рұқсат сұрайды: рұқсат беріп, «Орнату» басыңыз.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -351,7 +358,7 @@ $('#master').addEventListener('input', (e) => {
 
 // ---------- Жүктеу: қолданушының жүйесін белгілеу; /download сілтемесі ----------
 const ua = navigator.userAgent;
-const os = /Mac/i.test(ua) && !/iPhone|iPad/i.test(ua) ? 'mac' : /Windows/i.test(ua) ? 'win' : null;
+const os = /Android/i.test(ua) ? 'android' : /Mac/i.test(ua) && !/iPhone|iPad/i.test(ua) ? 'mac' : /Windows/i.test(ua) ? 'win' : null;
 if (os) $(`.dl[data-os="${os}"]`)?.classList.add('recommended');
 if (location.pathname.replace(/\/+$/, '') === '/download') {
   requestAnimationFrame(() => $('#download').scrollIntoView());

@@ -4,11 +4,17 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!assets/|audio/|logo\\.png|favicon\\.svg|.*\\.dmg).*)",
+      "source": "/((?!assets/|audio/|logo\\.png|favicon\\.svg|.*\\.dmg|.*\\.apk|version_manifest\\.json).*)",
       "destination": "/index.html"
     }
   ],
   "headers": [
+    {
+      "source": "/(.*)\\.apk",
+      "headers": [
+        { "key": "Content-Type", "value": "application/vnd.android.package-archive" }
+      ]
+    },
     {
       "source": "/audio/(.*)",
       "headers": [
