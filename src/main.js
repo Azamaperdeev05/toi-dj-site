@@ -250,7 +250,7 @@ document.querySelector('#app').innerHTML = `
       </div>
       <div class="dl" data-os="android">
         <div class="dl-head">${svg('android', 22)}<h3>Android</h3><span class="badge">Сізге осы</span></div>
-        <p class="muted">Телефон мен планшет: компьютердегі TOI DJ-дің пульті (Wi-Fi арқылы)</p>
+        <p class="muted">Планшет: толық DJ пульті. Телефон: компьютердегі немесе планшеттегі TOI DJ-дің пульті (Wi-Fi арқылы)</p>
         <a class="btn btn-primary" href="/Toi-DJ-Android.apk" download>Жүктеу (.apk)</a>
         <p class="note">Орнатқанда Android «белгісіз көздерден орнатуға» рұқсат сұрайды: рұқсат беріп, «Орнату» басыңыз.</p>
       </div>
