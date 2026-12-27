@@ -204,14 +204,14 @@ document.querySelector('#app').innerHTML = `
         <h3>Сынақ</h3>
         <p class="price">0 ₸</p>
         <p class="price-note">30 күн, карта керек емес</p>
-        <ul><li>Барлық мүмкіндіктер</li><li>Google аккаунтымен кіру</li><li>Бір компьютерге</li></ul>
+        <ul><li>Барлық мүмкіндіктер</li><li>Тіркелу керек емес</li><li>Бір құрылғыға</li></ul>
         <a class="btn btn-ghost" href="#download">Тегін жүктеу</a>
       </div>
       <div class="plan">
         <h3>PRO <span class="offer">Алғашқы 10 адамға</span></h3>
         <p class="price">15 000 ₸</p>
         <p class="price-note">бір рет · кейін <b>29 990 ₸</b></p>
-        <ul><li>Мерзімсіз лицензия</li><li>Барлық жаңартулар тегін</li><li>Жаңа ноутбукке көшіру</li><li>WhatsApp арқылы қолдау</li></ul>
+        <ul><li>Мерзімсіз лицензия</li><li>Барлық жаңартулар тегін</li><li>Жаңа құрылғыға көшіру</li><li>WhatsApp арқылы қолдау</li></ul>
         <a class="btn btn-ghost" href="${wa('Сәлеметсіз бе! TOI DJ PRO лицензиясын алғым келеді.')}" target="_blank" rel="noopener">PRO алу</a>
       </div>
       <div class="plan plan-pack">
@@ -229,7 +229,7 @@ document.querySelector('#app').innerHTML = `
         <a class="btn btn-primary" href="${wa('Сәлеметсіз бе! TOI DJ «PRO + Дайын пак» (49 900 ₸) алғым келеді.')}" target="_blank" rel="noopener">Дайын пакты алу</a>
       </div>
     </div>
-    <p class="pay-note">Төлем мен кілт WhatsApp арқылы. Кілтті бағдарламадағы «Кілт енгізу» батырмасына енгізесіз — лицензия бірден қосылады.</p>
+    <p class="pay-note">Бағдарламада «Сатып алу» басасыз, WhatsApp-қа құрылғы коды дайын барады. Төлем расталғанда PRO өзі қосылады, ештеңе енгізбейсіз.</p>
   </section>
 
   <section id="download" class="section" aria-labelledby="download-title">
@@ -245,8 +245,8 @@ document.querySelector('#app').innerHTML = `
       <div class="dl" data-os="win">
         <div class="dl-head">${svg('windows', 20)}<h3>Windows</h3><span class="badge">Сізге осы</span></div>
         <p class="muted">Windows 10 / 11, x64</p>
-        <a class="btn btn-ghost" href="${WHATSAPP}" target="_blank" rel="noopener">Орнатқышты сұрау</a>
-        <p class="note">Windows орнатқышы жақында осы бетке қойылады. Әзірге WhatsApp арқылы жібереміз.</p>
+        <a class="btn btn-primary" href="/Toi-DJ-Setup.exe" download>Жүктеу (.exe)</a>
+        <p class="note">Бірінші рет ашқанда Windows ескертсе: «Толығырақ» → «Бәрібір іске қосу».</p>
       </div>
       <div class="dl" data-os="android">
         <div class="dl-head">${svg('android', 22)}<h3>Android</h3><span class="badge">Сізге осы</span></div>
