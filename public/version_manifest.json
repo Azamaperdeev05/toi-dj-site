@@ -1,12 +1,23 @@
 {
-  "version": "1.1.0",
-  "buildNumber": 2,
-  "releaseDate": "2026-10-15",
+  "version": "1.4.1",
+  "buildNumber": 7,
+  "releaseDate": "2026-12-28",
   "mandatory": false,
-  "fileSizeMb": 14.0,
-  "downloadUrlMac": "https://toidj.vercel.app/Toi%20DJ.dmg",
+  "releaseNotes": "Google аккаунты мен тіркелу енді керек емес: бағдарлама бірден ашылады. PRO төлем расталғанда өзі қосылады. Планшет пен Windows жаңартуды бағдарлама ішінен орнатады.",
+  "downloadUrlWindows": "https://toidj.vercel.app/Toi-DJ-Setup.exe",
+  "downloadUrlAndroid": "https://toidj.vercel.app/Toi-DJ-Android.apk",
+  "downloadUrlMac": "https://toidj.vercel.app/Toi%20DJ-macOS-Universal.dmg",
   "downloadUrlMacArm64": "https://toidj.vercel.app/Toi%20DJ-macOS-arm64.dmg",
   "downloadUrlMacX64": "https://toidj.vercel.app/Toi%20DJ-macOS-x64.dmg",
-  "downloadUrlWindows": "https://toidj.vercel.app/Toi%20DJ.dmg",
-  "releaseNotes": "1. .toi форматы: Плейлисттер мен 64-сэмплер банкін толық сақтау және қалпына келтіру.\n2. Флешкамен автоматты синхрондау: Басты музыка қалтасындағы жасырын .toidj_manifest.toi файлы.\n3. Бос орын сақтау (Vacancy Preservation): Музыка өшсе де диджей реттілігі бұзылмайды.\n4. macOS Apple Silicon (ARM64) және Intel (x64) үшін бөлек оңтайландырылған DMG құрастырылымдары."
+  "sha256Windows": "89a42c212bd1013cb1019fdabff0d64c8a40d4e913ffad55ac0da11f422b8f42",
+  "sha256Android": "472d98281e1d927f0e9a88c0eee389fc9e1133265e64d49fd5310a6fec62416e",
+  "sha256Mac": "a8fd1828e1f3a8280d7b8dd5c03a1942e5d8ec9bbd5c3a3c085365ccb9ffdc18",
+  "sha256MacArm64": "ff42fb7929e526e712a35327ff50f76e898d7f90a84b6bde0bf0bd573ad73cc4",
+  "sha256MacX64": "71c084ddfe74a10589f6999b7a4f74bbbeb7d6f0a5a70323b0f93d7ff3c759df",
+  "fileSizeMb": 73.4,
+  "signature": {
+    "algorithm": "ECDSA_P256_SHA256",
+    "keyId": "r1",
+    "value": "cq5JHPgoXeaW90Jfp1HcFhdk63Z9VBITVFRYPAvBKP_54JAAM7TmXBPPNQ0zptPYq2PlZ0tiJDw-vWiGpSBSwQ"
+  }
 }
