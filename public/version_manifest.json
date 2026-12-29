@@ -1,23 +1,23 @@
 {
-  "version": "1.4.1",
-  "buildNumber": 7,
-  "releaseDate": "2026-12-28",
+  "version": "1.5.0",
+  "buildNumber": 9,
+  "releaseDate": "2026-12-29",
   "mandatory": false,
-  "releaseNotes": "Google аккаунты мен тіркелу енді керек емес: бағдарлама бірден ашылады. PRO төлем расталғанда өзі қосылады. Планшет пен Windows жаңартуды бағдарлама ішінен орнатады.",
+  "releaseNotes": "Әндер енді ырғақпен, асықпай ауысады: би үзілмейді. Банк ауысқанда сэмпл соңына дейін ойнайды. «Сөйлеу» мен «Жұмсақ тоқтату» батырмалары қосылды.",
   "downloadUrlWindows": "https://toidj.vercel.app/Toi-DJ-Setup.exe",
   "downloadUrlAndroid": "https://toidj.vercel.app/Toi-DJ-Android.apk",
   "downloadUrlMac": "https://toidj.vercel.app/Toi%20DJ-macOS-Universal.dmg",
   "downloadUrlMacArm64": "https://toidj.vercel.app/Toi%20DJ-macOS-arm64.dmg",
   "downloadUrlMacX64": "https://toidj.vercel.app/Toi%20DJ-macOS-x64.dmg",
-  "sha256Windows": "89a42c212bd1013cb1019fdabff0d64c8a40d4e913ffad55ac0da11f422b8f42",
-  "sha256Android": "472d98281e1d927f0e9a88c0eee389fc9e1133265e64d49fd5310a6fec62416e",
-  "sha256Mac": "a8fd1828e1f3a8280d7b8dd5c03a1942e5d8ec9bbd5c3a3c085365ccb9ffdc18",
-  "sha256MacArm64": "ff42fb7929e526e712a35327ff50f76e898d7f90a84b6bde0bf0bd573ad73cc4",
-  "sha256MacX64": "71c084ddfe74a10589f6999b7a4f74bbbeb7d6f0a5a70323b0f93d7ff3c759df",
-  "fileSizeMb": 73.4,
+  "sha256Windows": "84aca9948881baf72f8a1232c44fd5bf4821e04780cd1e62cd36b8e6b5efefd8",
+  "sha256Android": "0edf7e201bfbafac1ce5998802a5643907d98c3fe7091d58b336eb0d0ff84736",
+  "sha256Mac": "e466b1e715412825c445476bc095df90223881775c504fa13e93c4a6c1bde7e1",
+  "sha256MacArm64": "5be6eb780a4c7d99deea61807a958b0acb4b943a41ce281aafed125173ee2b1d",
+  "sha256MacX64": "6ca75a12f8f73579ecaac25cb056324a0f7843b401049ecbede54f2bdf7b2868",
+  "fileSizeMb": 79.3,
   "signature": {
     "algorithm": "ECDSA_P256_SHA256",
     "keyId": "r1",
-    "value": "cq5JHPgoXeaW90Jfp1HcFhdk63Z9VBITVFRYPAvBKP_54JAAM7TmXBPPNQ0zptPYq2PlZ0tiJDw-vWiGpSBSwQ"
+    "value": "L2x5OBp5T2KLVQWHBUcFzOWtqvJukE58qXjIHZVRZ_4L_5iPw3XeGmnviPhXv9H8V64H2uYtsddAadZKF7B_oA"
   }
 }
